@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Polyglot Social</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#feed" aria-label="Polyglot Social home">
+        <span class="brand-mark">PS</span>
+        <span>Polyglot Social</span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary">
+        <a class="nav-link authed" href="#feed" hidden>Feed</a>
+        <a class="nav-link authed" href="#compose" hidden>Compose</a>
+        <a class="nav-link authed" href="#profile" hidden>Profile</a>
+        <a class="nav-link authed" href="#suggestions" hidden>Suggestions</a>
+        <button class="icon-button" id="themeToggle" type="button" title="Toggle theme">◐</button>
+        <button class="ghost-button" id="logoutButton" type="button" hidden>Log out</button>
+      </nav>
+    </header>
+
+    <main id="appRoot" class="view-shell" aria-live="polite"></main>
+
+    <div id="toastRegion" class="toasts" aria-live="assertive"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
